@@ -6,14 +6,14 @@ Data serialization library
 
 Serialize/Unserialize content to/from
 * Ascii art
-* [CSV]
-* [INI] dialects
-* [JSON]
-* [Lua]
+* [CSV](CSV)
+* [INI](INI dialects)
+* [JSON](JSON)
+* [Lua](Lua)
 * Plain text
 * URL-encoded [application/x-www-form-urlencoded](https://datatracker.ietf.org/doc/html/rfc3986)
 * XML ([ApplePropertyList](Apple property list))
-* [YAML]
+* [YAML(YAML)]
 
 ## Installation
 

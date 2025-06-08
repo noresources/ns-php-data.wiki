@@ -5,11 +5,15 @@ Data serialization library
 ## Features
 
 Serialize/Unserialize content to/from
-* JSON
-* YAML
-* CSV
-* INI
+* Ascii art
+* [CSV]
+* [INI] dialects
+* [JSON]
+* [Lua]
+* Plain text
 * URL-encoded [application/x-www-form-urlencoded](https://datatracker.ietf.org/doc/html/rfc3986)
+* XML ([ApplePropertyList](Apple property list))
+* [YAML]
 
 ## Installation
 
